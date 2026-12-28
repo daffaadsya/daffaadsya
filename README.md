@@ -4,7 +4,7 @@
 
 I plan and test small AI tools for businesses: assistants that answer from company documents, take bookings, or read purchase orders. I set the requirements and test the results. Claude Code, an AI coding tool, writes the code.
 
-I'm an Information Systems student in Jakarta, Indonesia, three to four hours behind Sydney.
+I'm an Information Systems student in Jakarta, Indonesia, three to four hours behind Sydney. Full case studies are on my website: https://daffaadsya.com
 
 ## Demos you can try
 
